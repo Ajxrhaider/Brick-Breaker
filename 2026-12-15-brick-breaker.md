@@ -358,3 +358,14 @@ User asked to remove anything not related to Voix ERP from the repo and the chat
 - Gmail Drafts: final draft `r2972450705117828530` (send-ready, password placeholders), short draft `r2467970636225559532` (optional alternative). Outdated long draft deleted.
 - Drive folder "Voix — Meet the team" (1wFw4SSuKG5baj1BdJMiH1QkPra50-FM7): final email, short email, checklist, render steps, both plugin zips + steps + previews, blueprint, logo, photos, slide reference.
 - Memory: live log + Supabase seq 1–13.
+
+---
+
+## Prompt 13 — "Please open a pull request for the changes on this branch."
+
+- Opened **PR #6** on Ajxrhaider/Brick-Breaker: https://github.com/Ajxrhaider/Brick-Breaker/pull/6 — "Voix ERP handover package — finalize branch (remove non-ERP files)", base `main` ← head `arena/ba0e465f-brick-breaker`, 1 commit (`a749eb4`), 34 files changed. State: OPEN.
+- PR body summarizes the 6-file Voix ERP package kept, the Brick-Breaker game files removed, and notes that no secrets are stored (placeholders only).
+
+### Protocol store (prompt 13)
+
+- Workspace live log appended (this section); Supabase chat_records seq 14 inserted; Drive live log re-uploaded as a fresh file (prior live log file trashed); Dropbox live log overwritten.
