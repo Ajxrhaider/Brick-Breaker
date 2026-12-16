@@ -369,3 +369,14 @@ User asked to remove anything not related to Voix ERP from the repo and the chat
 ### Protocol store (prompt 13)
 
 - Workspace live log appended (this section); Supabase chat_records seq 14 inserted; Drive live log re-uploaded as a fresh file (prior live log file trashed); Dropbox live log overwritten.
+
+---
+
+## Prompt 14 — "Please merge the pull request."
+
+- Merged **PR #6** ("Voix ERP handover package — finalize branch (remove non-ERP files)") into `main` with `gh pr merge 6 --merge`. Merge commit `f3c0c94` (2026-12-16T12:01:05Z). PR state: MERGED.
+- `main` now holds the Voix ERP handover package: README.md, 2026-12-15-brick-breaker.md, and voix-handover/{voix-handover-email-final.md, voix-handover-email-short.md, voix-handover-passwords-checklist.md, render-persistence-steps.md}; the Brick-Breaker game files are removed on `main`.
+
+### Protocol store (prompt 14)
+
+- Workspace live log appended (this section) and pushed to the branch; Supabase chat_records seq 15 inserted; Drive live log re-uploaded as a fresh file (prior live log file trashed); Dropbox live log overwritten.
